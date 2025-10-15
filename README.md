@@ -1,6 +1,6 @@
 # Retail Sales Analysis Project Using Python and SQL
-### Introduction
 
+### Introduction
 This repository hosts an end-to-end data analytics project that utilizes Python and SQL to analyze a retail orders dataset. The project focuses on extracting, transforming, and loading (ETL) data, cleaning and processing it using pandas, and performing analytical queries in SQL Server to derive insights.
 
 ### Setup and Data Acquisition
@@ -41,7 +41,4 @@ This repository hosts an end-to-end data analytics project that utilizes Python 
 - **Highest Profit Growth by Sub-Category**: Identified the sub-category with the highest profit growth from 2022 to 2023.
 
 ### Conclusion
-
 This repository provides a detailed walkthrough of the data analytics project, from data acquisition and cleaning to SQL analysis and insights generation. It serves as a practical example of integrating Python and SQL for data-driven decision-making in retail analytics.
-
----
